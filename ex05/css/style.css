@@ -1,0 +1,42 @@
+
+h1
+{
+    color: #c2185b;
+    font-size: 26px;
+    text-align: center;
+    margin: 0 0 22px;
+}
+.bo-cuc-2-cot
+{
+    display:grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+}
+.nhan-muc
+{
+    background-color: #FFC0cb;
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 16px;
+}
+.ds-vuong
+{
+    line-height: 1.9;
+    list-style-type: square;
+}
+.ds-tron
+{
+    line-height: 1.9;
+    list-style-type: circle;
+}
+.bo-cuc-cot-img
+{
+    width: 100%;
+    height: auto;
+}
+p
+{
+    text-align: right;
+    font-size: 14px;
+    color: blue;
+}
