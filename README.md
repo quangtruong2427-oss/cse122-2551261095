@@ -37,3 +37,8 @@ Mỗi thư mục bài có tệp `index.html` và tài nguyên đi kèm.
 - GitHub: [quangtruong2427-oss](https://github.com/quangtruong2427-oss)
 - MSSV: 2551261095
 - Môn học: CSE122 — Thiết kế Web
+
+## Ảnh demo
+Ảnh chụp màn hình trang ex08 (bố cục menu trái + danh sách bài viết):
+
+![Demo ex08](bai01/ex08/demo.png)
