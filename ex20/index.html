@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phòng thí nghiệm hiệu ứng ảnh CSS3 &amp; SVG Filter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="phong-thi-nghiem">
+        <header class="tieu-de">
+            <h1>Phòng thí nghiệm hiệu ứng ảnh CSS3 &amp; SVG Filter</h1>
+        </header>
+
+        <section class="khung-anh" aria-label="Khu vực xem trước hiệu ứng ảnh">
+            <img id="anh-demo" class="eff-gray" src="images/hoahong.gif" alt="Hoa hồng minh họa hiệu ứng" width="260" height="260">
+            <p class="chu-anh-kim">Special For You</p>
+        </section>
+
+        <section class="thanh-nut" aria-label="Chọn hiệu ứng">
+            <button type="button" class="nut active" data-eff="eff-gray">Gray</button>
+            <button type="button" class="nut" data-eff="eff-xray">Xray</button>
+            <button type="button" class="nut" data-eff="eff-invert">Invert</button>
+            <button type="button" class="nut" data-eff="eff-fliph">Flip H</button>
+            <button type="button" class="nut" data-eff="eff-flipv">FlipV</button>
+            <button type="button" class="nut" data-eff="eff-glow">Glow</button>
+            <button type="button" class="nut" data-eff="eff-shadow">Shadow</button>
+            <button type="button" class="nut" data-eff="eff-bold-shadow">Bold Shadow</button>
+            <button type="button" class="nut" data-eff="eff-dropshadow">DropShadow</button>
+            <button type="button" class="nut" data-eff="eff-blur">Blur</button>
+            <button type="button" class="nut" data-eff="eff-wave">Wave</button>
+            <button type="button" class="nut" data-eff="eff-mask">Mask</button>
+            <button type="button" class="nut" data-eff="eff-alpha">Alpha</button>
+        </section>
+    </main>
+
+    <svg width="0" height="0" aria-hidden="true">
+        <filter id="song">
+            <feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="14" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+    </svg>
+
+    <script>
+        const anh = document.getElementById("anh-demo");
+        const cacNut = document.querySelectorAll(".thanh-nut .nut");
+
+        cacNut.forEach((nut) => {
+            nut.addEventListener("click", () => {
+                cacNut.forEach((n) => n.classList.remove("active"));
+                nut.classList.add("active");
+                anh.className = nut.dataset.eff;
+            });
+        });
+    </script>
+</body>
+</html>
