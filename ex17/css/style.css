@@ -1,0 +1,142 @@
+:root {
+    --nen-trang: #fff7ed;
+    --nen-the: #ffffff;
+    --cam-chinh: #c2410c;
+    --cam-dam: #9a3412;
+    --chu-chinh: #1e293b;
+    --do-loi: #dc2626;
+    --nen-loi: #fef2f2;
+    --xanh-ok: #16a34a;
+    --nen-ok: #f0fdf4;
+    --vien: #cbd5e1;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--nen-trang);
+    color: var(--chu-chinh);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 28px 16px;
+}
+
+.khung-trang {
+    width: 100%;
+    max-width: 560px;
+}
+
+.the-dk {
+    width: 100%;
+    background-color: var(--nen-the);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+.dau-form {
+    background-color: var(--cam-chinh);
+    color: #ffffff;
+    padding: 22px 26px;
+}
+
+.dau-form h1 {
+    font-size: 24px;
+    margin-bottom: 4px;
+}
+
+.dau-form p {
+    font-size: 14px;
+    opacity: 0.92;
+}
+
+.than-form {
+    padding: 24px 26px;
+}
+
+.nhom {
+    margin-bottom: 16px;
+}
+
+.nhom label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.nhom input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--vien);
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.nhom input:focus {
+    outline: none;
+    border-color: var(--cam-chinh);
+}
+
+.nhom.loi input {
+    border-color: var(--do-loi);
+    background-color: var(--nen-loi);
+}
+
+.nhom.ok input {
+    border-color: var(--xanh-ok);
+    background-color: var(--nen-ok);
+}
+
+.thong-bao {
+    font-size: 13px;
+    min-height: 18px;
+    margin-top: 4px;
+}
+
+.nhom.loi .thong-bao {
+    color: var(--do-loi);
+}
+
+.nhom.ok .thong-bao {
+    color: var(--xanh-ok);
+}
+
+.nut-dk {
+    width: 100%;
+    background-color: var(--cam-chinh);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 6px;
+}
+
+.nut-dk:hover {
+    background-color: var(--cam-dam);
+}
+
+.ket-qua-chung {
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    color: var(--xanh-ok);
+}
+
+@media (max-width: 700px) {
+    .dau-form,
+    .than-form {
+        padding: 18px 16px;
+    }
+}
