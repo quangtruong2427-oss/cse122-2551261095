@@ -1,0 +1,7 @@
+:root {
+    --club-max-width: 720px;
+}
+
+.club-card {
+    max-width: var(--club-max-width);
+}
