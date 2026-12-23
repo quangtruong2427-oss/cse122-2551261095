@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cổng thông tin Hệ thống bài tập Lập trình Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="cong-thong-tin">
+        <header class="vung-banner">
+            <img src="images/LogoTT.gif" alt="Logo TT" width="80" height="80">
+            <div class="tieu-de-banner">
+                <h1>Hệ thống bài tập Lập trình Web</h1>
+                <p>Thực hành HTML5, CSS3 Grid Areas &amp; Thiết kế giao diện hiện đại</p>
+            </div>
+        </header>
+
+        <nav class="vung-menu" aria-label="Danh mục bài học">
+            <h2>Danh mục</h2>
+            <ul>
+                <li><a href="#gioi-thieu">Giới thiệu môn học</a></li>
+                <li><a href="#html-css">Bài tập HTML5 &amp; CSS3</a></li>
+                <li><a href="#javascript">Bài tập JavaScript</a></li>
+                <li><a href="#tai-lieu">Tài liệu tham khảo</a></li>
+            </ul>
+        </nav>
+
+        <main class="vung-main" id="gioi-thieu">
+            <h2>Chào mừng đến với Cổng thông tin học tập</h2>
+            <p>
+                Trang web này minh họa bố cục cổng thông tin 4 vùng bằng <strong>CSS Grid Areas</strong> (<code>banner</code>, <code>menu</code>, <code>main</code>, <code>qc</code>), thay thế hoàn toàn kỹ thuật <code>&lt;frameset&gt;</code> cũ.
+            </p>
+            <p id="html-css">
+                Nhờ <code>grid-template-areas</code> và <code>@media (max-width: 700px)</code>, bố cục tự động co giãn linh hoạt từ màn hình máy tính 3 cột sang màn hình điện thoại 1 cột mà vẫn giữ thứ tự nội dung rõ ràng.
+            </p>
+        </main>
+
+        <aside class="vung-qc" aria-label="Quảng cáo khóa học">
+            <h2>Góc tài nguyên</h2>
+            <img src="images/Qcao01.gif" alt="Khóa học HTML5 và CSS3" width="220" height="140">
+            <img src="images/Qcao02.gif" alt="Thực hành JavaScript ES6" width="220" height="140">
+        </aside>
+    </div>
+</body>
+</html>
