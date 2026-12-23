@@ -1,0 +1,130 @@
+:root {
+    --cam-chu: #E65100;
+    --xanh-vien: #2E7D32;
+    --nen-aside: #f4fbf4;
+    --nen-trang: #ffffff;
+    --chu-chinh: #1e293b;
+    --chu-phu: #475569;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #f8fafc;
+    color: var(--chu-chinh);
+    padding: 32px 16px;
+    line-height: 1.7;
+}
+
+.trang-bai {
+    max-width: 920px;
+    margin: 0 auto;
+    background-color: var(--nen-trang);
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
+
+.tieu-de {
+    margin-bottom: 24px;
+    border-bottom: 2px solid #fed7aa;
+    padding-bottom: 14px;
+}
+
+.tieu-de h1 {
+    color: var(--cam-chu);
+    font-size: 32px;
+    line-height: 1.3;
+}
+
+.tieu-de h1 span {
+    display: block;
+    font-size: 0.6em;
+    font-weight: normal;
+    color: var(--chu-phu);
+    margin-top: 4px;
+}
+
+.cot-bai {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    align-items: start;
+    margin-bottom: 28px;
+}
+
+.van-ban p {
+    margin-bottom: 14px;
+    text-align: justify;
+}
+
+.van-ban p:first-of-type::first-letter {
+    float: left;
+    font-size: 3rem;
+    line-height: 0.9;
+    padding-right: 8px;
+    color: var(--cam-chu);
+    font-weight: bold;
+}
+
+.anh-minh-hoa {
+    margin: 0;
+}
+
+.anh-minh-hoa img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.anh-minh-hoa figcaption {
+    margin-top: 8px;
+    font-size: 13px;
+    font-style: italic;
+    color: var(--chu-phu);
+    text-align: center;
+}
+
+.hop-am-thuc {
+    border: 2px solid var(--xanh-vien);
+    background-color: var(--nen-aside);
+    border-radius: 10px;
+    padding: 20px 24px;
+}
+
+.hop-am-thuc h2 {
+    color: var(--xanh-vien);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.danh-sach-mon {
+    columns: 2;
+    column-gap: 28px;
+    padding-left: 20px;
+}
+
+.danh-sach-mon li {
+    margin-bottom: 6px;
+}
+
+@media (max-width: 700px) {
+    .trang-bai {
+        padding: 20px 16px;
+    }
+
+    .cot-bai {
+        grid-template-columns: 1fr;
+    }
+
+    .danh-sach-mon {
+        columns: 1;
+    }
+}
