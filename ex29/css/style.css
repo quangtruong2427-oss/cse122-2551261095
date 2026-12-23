@@ -1,0 +1,7 @@
+:root {
+    --table-card-radius: 12px;
+}
+
+.card {
+    border-radius: var(--table-card-radius);
+}
