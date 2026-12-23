@@ -1,0 +1,112 @@
+:root {
+    --nen-trang: #0f172a;
+    --nen-khung: #1c2226;
+    --chu-chinh: #f8fafc;
+    --nut-nen: #334155;
+    --nut-active: #0d6efd;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--nen-trang);
+    color: var(--chu-chinh);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 28px 16px;
+}
+
+.phong-thi-nghiem {
+    width: 100%;
+    max-width: 780px;
+}
+
+.tieu-de {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.tieu-de h1 {
+    font-size: 24px;
+}
+
+.khung-anh {
+    background-color: var(--nen-khung);
+    border-radius: 12px;
+    padding: 28px 20px;
+    text-align: center;
+    margin-bottom: 20px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+#anh-demo {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    transition: filter 0.35s ease, transform 0.35s ease, opacity 0.35s ease;
+}
+
+.chu-anh-kim {
+    margin-top: 16px;
+    font-size: 26px;
+    font-style: italic;
+    font-weight: bold;
+    background: linear-gradient(90deg, #facc15, #fef08a, #ca8a04);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.thanh-nut {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.nut {
+    background-color: var(--nut-nen);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 14px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.nut.active {
+    background-color: var(--nut-active);
+}
+
+.eff-gray { filter: grayscale(1); }
+.eff-xray { filter: grayscale(1) invert(1) contrast(1.4); }
+.eff-invert { filter: invert(1); }
+.eff-fliph { transform: scaleX(-1); }
+.eff-flipv { transform: scaleY(-1); }
+.eff-glow { filter: brightness(1.3) drop-shadow(0 0 16px #facc15); }
+.eff-shadow { filter: drop-shadow(6px 6px 6px rgba(0, 0, 0, 0.75)); }
+.eff-bold-shadow { filter: drop-shadow(12px 12px 4px rgba(0, 0, 0, 0.9)); }
+.eff-dropshadow { filter: drop-shadow(0 12px 18px rgba(13, 110, 253, 0.7)); }
+.eff-blur { filter: blur(4px); }
+.eff-wave { filter: url(#song); }
+.eff-mask { filter: sepia(0.8) contrast(1.3) brightness(0.95); }
+.eff-alpha { opacity: 0.45; }
+
+@media (max-width: 700px) {
+    .tieu-de h1 {
+        font-size: 20px;
+    }
+
+    .chu-anh-kim {
+        font-size: 22px;
+    }
+}
