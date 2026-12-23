@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiểm tra dữ liệu biểu mẫu bằng JavaScript</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="khung-trang">
+        <form class="the-dk" id="form-dang-ky" novalidate>
+            <header class="dau-form">
+                <h1>Đăng ký tài khoản</h1>
+                <p>Vui lòng nhập đầy đủ thông tin hợp lệ bên dưới.</p>
+            </header>
+
+            <section class="than-form">
+                <div class="nhom">
+                    <label for="ho-ten">Họ và tên</label>
+                    <input type="text" id="ho-ten" name="ho-ten" placeholder="Nhập họ và tên">
+                    <p class="thong-bao" id="tb-ho-ten"></p>
+                </div>
+
+                <div class="nhom">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="example@email.com">
+                    <p class="thong-bao" id="tb-email"></p>
+                </div>
+
+                <div class="nhom">
+                    <label for="mat-khau">Mật khẩu</label>
+                    <input type="password" id="mat-khau" name="mat-khau" placeholder="Tối thiểu 6 ký tự">
+                    <p class="thong-bao" id="tb-mat-khau"></p>
+                </div>
+
+                <div class="nhom">
+                    <label for="xac-nhan">Xác nhận mật khẩu</label>
+                    <input type="password" id="xac-nhan" name="xac-nhan" placeholder="Nhập lại mật khẩu">
+                    <p class="thong-bao" id="tb-xac-nhan"></p>
+                </div>
+
+                <button type="submit" class="nut-dk">Đăng ký</button>
+                <p class="ket-qua-chung" id="ket-qua-chung"></p>
+            </section>
+        </form>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
