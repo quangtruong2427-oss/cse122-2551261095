@@ -1,8 +1,80 @@
 :root {
     --card-img-height: 175px;
+    --bg-surface: #ffffff;
+    --bg-page: #f1f5f9;
+    --text-main: #0f172a;
+    --text-muted: #64748b;
+    --danger-accent: #dc2626;
+    --primary-accent: #2563eb;
+    --border-soft: #e2e8f0;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-surface: #1e293b;
+        --bg-page: #0f172a;
+        --text-main: #e2e8f0;
+        --text-muted: #94a3b8;
+        --border-soft: #334155;
+    }
+}
+
+.card {
+    background-color: var(--bg-surface);
+    color: var(--text-main);
+    border: 1px solid var(--border-soft);
+    border-radius: 0.75rem;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
 }
 
 .card-img-top {
+    width: 100%;
     height: var(--card-img-height);
     object-fit: cover;
+    display: block;
+}
+
+.btn-solid.theme-danger {
+    background-color: var(--danger-accent);
+    color: #ffffff;
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.55rem 1rem;
+    cursor: pointer;
+}
+
+.accordion {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-soft);
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+
+.dialog {
+    background-color: var(--bg-surface);
+    color: var(--text-main);
+    border: 1px solid var(--border-soft);
+    border-radius: 0.75rem;
+    max-width: 520px;
+    width: calc(100% - 2rem);
+}
+
+@media (max-width: 768px) {
+    .card-img-top {
+        height: 175px;
+    }
+
+    .accordion-header,
+    .accordion-body {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    h2 {
+        font-size: 1.4rem;
+    }
 }
