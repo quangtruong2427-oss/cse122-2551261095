@@ -1,10 +1,30 @@
 :root {
     --portal-max-width: 900px;
     --slide-height: 360px;
+    --bg-surface: #ffffff;
+    --bg-page: #f1f5f9;
+    --text-main: #0f172a;
+    --primary-accent: #2563eb;
+    --border-soft: #cbd5e1;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-surface: #1e293b;
+        --bg-page: #0f172a;
+        --text-main: #e2e8f0;
+        --primary-accent: #60a5fa;
+        --border-soft: #334155;
+    }
 }
 
 .container {
     max-width: var(--portal-max-width);
+}
+
+.carousel {
+    border-radius: 0.75rem;
+    overflow: hidden;
 }
 
 .carousel-item img {
@@ -12,8 +32,36 @@
     object-fit: cover;
 }
 
-@media (max-width: 700px) {
+.nav-pills {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.nav-pills .nav-link.active {
+    background-color: var(--primary-accent);
+    color: #ffffff;
+}
+
+.tab-content {
+    background-color: var(--bg-surface);
+    color: var(--text-main);
+    border: 1px solid var(--border-soft);
+    border-radius: 0.75rem;
+}
+
+@media (max-width: 768px) {
     .carousel-item img {
-        height: 240px;
+        height: 260px;
+    }
+}
+
+@media (max-width: 576px) {
+    .carousel-item img {
+        height: 210px;
+    }
+
+    .nav-pills {
+        justify-content: center;
     }
 }
