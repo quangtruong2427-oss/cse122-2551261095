@@ -1,17 +1,64 @@
 :root {
     --sidebar-width: 230px;
+    --sidebar-bg: #1e293b;
+    --bg-surface: #ffffff;
+    --text-main: #0f172a;
+    --primary-accent: #2563eb;
+    --border-soft: #e2e8f0;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-surface: #1e293b;
+        --text-main: #e2e8f0;
+        --border-soft: #334155;
+    }
 }
 
 .sidebar {
     width: var(--sidebar-width);
+    background-color: var(--sidebar-bg);
+}
+
+.sidebar .nav-link {
+    display: flex;
+    width: 100%;
+    justify-content: flex-start;
 }
 
 .progress {
     --bs-progress-height: 6px;
+    height: 6px;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.card {
+    background-color: var(--bg-surface);
+    color: var(--text-main);
+    border-color: var(--border-soft);
+}
+
+.list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
 }
 
 @media (max-width: 768px) {
     .sidebar {
         width: 100%;
+    }
+
+    main.col {
+        padding: 1.25rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .list-group-item {
+        flex-direction: column;
+        align-items: flex-start;
     }
 }
