@@ -1,7 +1,61 @@
 :root {
     --table-card-radius: 12px;
+    --bg-surface: #ffffff;
+    --text-main: #0f172a;
+    --primary-accent: #2563eb;
+    --success-bg: #16a34a;
+    --warning-bg: #f59e0b;
+    --border-soft: #e2e8f0;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-surface: #1e293b;
+        --text-main: #e2e8f0;
+        --border-soft: #334155;
+    }
 }
 
 .card {
+    background-color: var(--bg-surface);
+    color: var(--text-main);
+    border: 1px solid var(--border-soft);
     border-radius: var(--table-card-radius);
+}
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.badge.theme-primary {
+    background-color: var(--primary-accent);
+    color: #ffffff;
+}
+
+.badge.theme-success {
+    background-color: var(--success-bg);
+    color: #ffffff;
+}
+
+.badge.theme-warning {
+    background-color: var(--warning-bg);
+    color: #0f172a;
+}
+
+.pagination {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+}
+
+@media (max-width: 768px) {
+    .card-body {
+        padding: 1rem;
+    }
+
+    .table th,
+    .table td {
+        white-space: nowrap;
+    }
 }
